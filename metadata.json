@@ -1,0 +1,6 @@
+{
+  "name": "Saint-Gobain | Gestão de Inventário e Controle de Estoque",
+  "description": "Sistema institucional de gestão de inventário, controle de estoque, leitura de códigos e inspeções mensais por setor da Saint-Gobain com exportação completa para Google Apps Script.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
